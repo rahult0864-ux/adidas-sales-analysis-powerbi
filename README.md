@@ -26,6 +26,11 @@ Adidas Sales Analysis Dashboard - Power BI
 
 
 ## Objective
+What is the key pain point?
+
+As a marketing student, I want to understand how a sportswear brand like Adidas performs across different product categories, regions, retailers, and sales channels. Analyzing sales data can help me explore how product demand, distribution channels, pricing, and market differences relate to business performance.
+
+Without a structured analysis, it can be difficult to identify which products generate the most revenue, which regions offer stronger sales opportunities, and which sales channels contribute most to profitability.
 
 ## User Story
 
